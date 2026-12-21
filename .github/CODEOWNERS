@@ -1,0 +1,16 @@
+/.github/             @xiaoshuang9527
+/.gitignore           @xiaoshuang9527
+/AGENTS.md            @xiaoshuang9527
+/Makefile             @xiaoshuang9527
+/uv.lock              @xiaoshuang9527
+/uv.toml              @xiaoshuang9527
+/*lint*               @xiaoshuang9527
+/tsconfig*.json       @xiaoshuang9527
+pyproject.toml        @xiaoshuang9527
+*ruff.toml            @xiaoshuang9527
+*mypy.ini             @xiaoshuang9527
+setup.cfg             @xiaoshuang9527
+*pytest.ini           @xiaoshuang9527
+*pytest.toml          @xiaoshuang9527
+conftest.py           @xiaoshuang9527
+/backend/tests/       @xiaoshuang9527
