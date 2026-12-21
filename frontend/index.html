@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poteto Trust Lab — Home Smoke</title>
+  </head>
+  <body>
+    <main class="card">
+      <header class="header">
+        <h1>Poteto Trust Lab</h1>
+        <span class="badge" data-testid="status-badge" data-state="idle">Ready</span>
+      </header>
+      <p class="subtitle">
+        Minimal frontend verification surface for deterministic Playwright smoke checks.
+      </p>
+
+      <form id="smoke-form" novalidate>
+        <div class="field">
+          <label for="smoke-note-input">Smoke check note</label>
+          <input
+            id="smoke-note-input"
+            name="note"
+            type="text"
+            placeholder="Enter a short verification note"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Submit note</button>
+          <button type="button" id="cancel-button" class="btn-secondary">Cancel</button>
+        </div>
+      </form>
+
+      <p class="alert" role="alert" hidden></p>
+
+      <section class="summary" aria-label="Smoke check status">
+        <div class="summary-row">
+          <span class="summary-label">Latest status</span>
+          <span class="summary-value" data-testid="result-message">No smoke note submitted yet.</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Submissions</span>
+          <span class="summary-value" data-testid="submission-count">0</span>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
